@@ -23,7 +23,7 @@ int main()
     table.uradora_indicators = {};
 
     PlayerState player;
-    player.hand = from_mpsz("222567m345p33667s");
+    player.hand = from_mpsz("026m1358p1345579s");
     player.seat_wind = Tile::East;
 
     ExpectedScoreCalculator::Config calc_config;

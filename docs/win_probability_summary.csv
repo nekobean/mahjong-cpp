@@ -1,0 +1,5 @@
+scenario,tiles,wins,win_probability_pct,ci95_low_pct,ci95_high_pct,trials_with_overfull_initial_hand,overfull_initial_copies,trials_with_fifth_copy_discard,fifth_copy_discards,fifth_trial_ci95_low_pct,fifth_trial_ci95_high_pct
+baseline,136,81547,8.154700,8.101222,8.208500,0,0,0,0,0.000000,0.000384
+A,100,199112,19.911200,19.833048,19.989583,0,0,0,0,0.000000,0.000384
+B,164,117498,11.749800,11.686834,11.813060,446,454,17177,18992,1.692419,1.743352
+C,154,96093,9.609300,9.551691,9.667219,22312,26663,319439,628356,31.852584,32.035354
